@@ -1,0 +1,25 @@
+# Carpetas pesadas y privadas (CUIDADO: NO SUBIR)
+Code/
+mozilla/
+obsidian/
+pulse/
+dconf/
+gh/
+session/
+gtk-3.0/
+cachyos/
+fish/
+micro/
+
+# Archivos de configuración del sistema que no necesitas
+dolphinrc
+trashrc
+user-dirs.dirs
+user-dirs.locale
+cachyos-hello.json
+
+# Archivos propios de Git
+.git/
+
+#Temporary saves
+*.save
