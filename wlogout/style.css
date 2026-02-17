@@ -1,0 +1,113 @@
+/* ----------- Wlogout Style ----------- */
+
+* {
+    background-image: none;
+    box-shadow: none;
+}
+
+window {
+    font-family: "Iosevka Nerd Font";
+    font-size: 14pt;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: rgba(20, 25, 30, 0.85);
+}
+
+button {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 60px;
+    background-color: transparent;
+    border: none;
+    border-radius: 0px;
+    margin: 40px 30px;
+    min-width: 100px;
+    min-height: 100px;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    color: #ffffff;
+}
+
+button:focus,
+button:active {
+    outline-style: none;
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    background-size: 100px;
+    border-radius: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    min-width: 120px;
+    min-height: 120px;
+    color: transparent;
+    margin: 20px;
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2)
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+
+button:hover label {
+    opacity: 0;
+}
+
+button label {
+    color: #ffffff;
+    font-size: 14pt;
+    font-weight: 500;
+    margin-top: 10px;
+    transition: opacity 0.2s ease;
+}
+
+#shutdown {
+    background-image: image(url("./icons/power.png"));
+}
+
+#shutdown:hover {
+    background-color: rgba(255, 100, 100, 0.85);
+    border-color: rgba(255, 120, 120, 0.9);
+    background-image: image(url("./icons/power-hover.png"));
+}
+
+#reboot {
+    background-image: image(url("./icons/restart.png"));
+}
+
+#reboot:hover {
+    background-color: rgba(100, 180, 255, 0.85);
+    border-color: rgba(120, 190, 255, 0.9);   
+    background-image: image(url("./icons/restart-hover.png"));
+}
+
+#logout {
+    background-image: image(url("./icons/logout.png"));
+}
+
+#logout:hover {
+    background-color: rgba(150, 200, 150, 0.85);
+    border-color: rgba(170, 210, 170, 0.9);
+    background-image: image(url("./icons/logout-hover.png"));
+}
+
+#hibernate {
+    background-image: image(url("./icons/hibernate.png"));
+}
+
+
+#hibernate:hover {
+    background-color: rgba(180, 150, 255, 0.85);
+    border-color: rgba(190, 170, 255, 0.9);
+    background-image: image(url("./icons/hibernate-hover.png"));
+}
+ 
+
+#lock {
+    background-image: image(url("./icons/lock.png"));
+}
+
+#lock:hover {
+    background-color: rgba(255, 200, 100, 0.85);
+    border-color: rgba(255, 210, 120, 0.9);
+    background-image: image(url("./icons/lock-hover.png"));
+}
