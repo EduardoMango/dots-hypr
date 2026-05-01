@@ -1,0 +1,13 @@
+--- AUDIO Y RED ---
+Panel de Audio: pavucontrol
+Configurar WiFi: nmtui
+Bluetooth: bluetoothctl
+
+--- ARCHIVOS ---
+Descomprimir: unrar x / unzip / tar
+Explorador terminal: y
+Abrir archivo/URL: xdg-open [nombre]
+
+--- MONITOREO ---
+Monitor de recursos: btop
+
